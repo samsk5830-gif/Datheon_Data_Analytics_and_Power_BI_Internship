@@ -57,5 +57,5 @@ Python-based customer churn analysis and an interactive 3-page Power BI dashboar
 **Deliverables:**
 
 - `Task_3_churn_analysis.ipynb`
-- `Task_3_DAshboard.pbix`
+- `Task_3_Dashboard.pbix`
 - `Task_3_Churn_Analysis_Report.pdf`
