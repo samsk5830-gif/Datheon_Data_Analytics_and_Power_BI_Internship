@@ -20,7 +20,7 @@ Performed exploratory data analysis using Python to identify sales trends, custo
 - A 50% discount level showed negative average profit.
 
 **Deliverables:**
-- `Datheon_Task_01_Superstore_EDA.ipynb`
+- `Task_1_Superstore_EDA.ipynb`
 - `Task_1_EDA_Report.pdf`
 
 ---
