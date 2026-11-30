@@ -39,3 +39,23 @@ Interactive 4-page Power BI dashboard analyzing sales performance, regional tren
 **Deliverables:**
 - `Task_2_Dashboard.pbix`
 - `Task_2_Dashboard_Report.pdf`
+
+---
+## Task 3 – Customer Cohort & Churn Analysis
+
+Python-based customer churn analysis and an interactive 3-page Power BI dashboard identifying churn patterns, customer behaviour, billing trends, and high-risk customer segments.
+
+**Tools:** Python, Pandas, NumPy, Plotly, Google Colab, Power BI Desktop
+
+**Key Insights:**
+
+- Overall customer churn rate is 26.54%.
+- Customers in their first 12 months show the highest churn tendency.
+- Electronic-check customers have the highest churn rate among payment methods.
+- Identified high-risk customer segment has a 65.82% churn rate.
+
+**Deliverables:**
+
+- `Task_3_churn_analysis.ipynb`
+- `Task_3_DAshboard.pbix`
+- `Task_3_Churn_Analysis_Report.pdf`
