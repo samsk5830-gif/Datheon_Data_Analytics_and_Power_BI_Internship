@@ -61,7 +61,7 @@ Python-based customer churn analysis and an interactive 3-page Power BI dashboar
 - `Task_3_Churn_Analysis_Report.pdf`
 
 ---
-##Task 4 – Corporate Financial & Margin Performance Dashboard
+## Task 4 – Corporate Financial & Margin Performance Dashboard
 
 Power BI-based financial analysis and an interactive 3-page dashboard examining revenue performance, product profitability, country and segment comparisons, cost structure, budget targets, and discount scenario modelling.
 
