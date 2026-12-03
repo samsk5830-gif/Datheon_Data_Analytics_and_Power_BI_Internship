@@ -59,3 +59,23 @@ Python-based customer churn analysis and an interactive 3-page Power BI dashboar
 - `Task_3_churn_analysis.ipynb`
 - `Task_3_Dashboard.pbix`
 - `Task_3_Churn_Analysis_Report.pdf`
+
+---
+##Task 4 – Corporate Financial & Margin Performance Dashboard
+
+Power BI-based financial analysis and an interactive 3-page dashboard examining revenue performance, product profitability, country and segment comparisons, cost structure, budget targets, and discount scenario modelling.
+
+**Tools:** Power BI Desktop, Excel, DAX
+
+**Key Insights:**
+
+- Generated $118.73M in net sales from $127.93M in gross sales.
+- Achieved $16.89M in total profit with a 14.23% profit margin.
+- Government segment recorded the highest profit at approximately $11.39M.
+- Paseo contributed the highest share of product sales at 27.8%.
+- Built interactive discount scenario modelling to evaluate its impact on sales and profitability.
+
+**Deliverables:**
+
+- `Task_4_Dashboard.pbix`
+- `Task_4_Financial_Analysis_Report.pdf`
